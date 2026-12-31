@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../tests/EduHub.Tests/EduHub.Tests.csproj" />
+  <Project Path="EduHub.Ch01/EduHub.Ch01.csproj" />
+</Solution>
